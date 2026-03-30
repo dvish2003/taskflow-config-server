@@ -8,7 +8,7 @@ spring:
     config:
       server:
         git:
-          uri: file://${user.home}/Documents/TaskManager-Workspace/taskflow-config-repo
+          uri: file:///home/tashiwijethunga039/taskflow/config-repo
           clone-on-start: true
           default-label: main
 

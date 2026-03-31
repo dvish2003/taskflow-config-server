@@ -9,11 +9,10 @@ spring:
   cloud:
     config:
       server:
-        native:
-          search-locations: file:///Users/vishanchathuranga/Documents/TaskManager-Workspace/taskflow-config-repo/
-#        git:
-#          uri: file:///Users/vishanchathuranga/Documents/TaskManager-Workspace/taskflow-config-repo/
-#          default-label: main
+        git:
+          uri: https://github.com/dvish2003/taskflow-config-repo.git
+          default-label: main
+          clone-on-start: true
 
 management:
   endpoints:
